@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #070709;
+    color: #e2e2e2;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .gold-glow {
+    box-shadow: 0 0 30px rgba(201, 168, 76, 0.25), 0 0 60px rgba(201, 168, 76, 0.1);
+  }
+
+  .gold-border-glow {
+    border: 1px solid rgba(201, 168, 76, 0.4);
+    box-shadow: 0 0 20px rgba(201, 168, 76, 0.15), inset 0 0 20px rgba(201, 168, 76, 0.05);
+  }
+
+  .card-dark {
+    background: linear-gradient(135deg, #1a1a21 0%, #0f0f13 100%);
+    border: 1px solid rgba(201, 168, 76, 0.25);
+    transition: all 0.3s ease;
+  }
+
+  .card-dark:hover {
+    border-color: rgba(201, 168, 76, 0.6);
+    box-shadow: 0 0 30px rgba(201, 168, 76, 0.2), 0 8px 32px rgba(0, 0, 0, 0.4);
+    transform: translateY(-4px);
+  }
+
+  .btn-gold {
+    background: linear-gradient(135deg, #c9a84c 0%, #a8862e 100%);
+    color: #070709;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    transition: all 0.3s ease;
+  }
+
+  .btn-gold:hover {
+    background: linear-gradient(135deg, #e8c96f 0%, #c9a84c 100%);
+    box-shadow: 0 0 30px rgba(201, 168, 76, 0.5);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline-gold {
+    border: 1px solid #c9a84c;
+    color: #c9a84c;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-gold:hover {
+    background: rgba(201, 168, 76, 0.1);
+    box-shadow: 0 0 20px rgba(201, 168, 76, 0.3);
+    color: #e8c96f;
+  }
+
+  .section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.4), transparent);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #e8c96f 0%, #c9a84c 50%, #a8862e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .nav-link {
+    color: #9ca3af;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    transition: color 0.2s ease;
+    position: relative;
+  }
+
+  .nav-link:hover,
+  .nav-link.active {
+    color: #c9a84c;
+  }
+
+  .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #c9a84c;
+    border-radius: 1px;
+  }
+}
